@@ -67,7 +67,6 @@ private fun EpisodeCharactersList(episode: EpisodeDetail) {
             characterList.filterNotNull().forEach { character ->
                 Row(modifier = Modifier.padding(vertical = 8.dp)) {
 
-                    val imageUrl = character.image
                     Surface(
                         modifier = Modifier.preferredSize(28.dp),
                         shape = CircleShape,
